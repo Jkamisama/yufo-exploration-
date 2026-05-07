@@ -1,0 +1,72 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+.eggs/
+build/
+dist/
+develop-eggs/
+downloads/
+parts/
+sdist/
+wheels/
+*.manifest
+*.spec
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+.env/
+
+# IDEs / editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*.sublime-workspace
+*.sublime-project
+
+# OS junk
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Coverage / test artifacts
+.coverage
+.pytest_cache/
+htmlcov/
+.tox/
+.mypy_cache/
+.ruff_cache/
+
+# Local logs / run artifacts (keep canonical results, drop ad-hoc ones)
+*.log
+results/run_*.png
+results/tmp_*.png
+
+# Don't ignore the canonical paper figures or the trained weights —
+# they ARE the deliverable for this repo:
+#   results/training_curve.png
+#   results/training_curve_v2.png
+#   results/v2_benchmark.png
+#   results/coverage_comparison.png
+#   results/win_table.csv
+#   models/scorer_weights.npz
+#   models/yufo_v2.npz
+#   data/train.npz
+
+# Local Claude/agent artifacts that may have leaked in
+.claude/
+.anthropic/
+CLAUDE.md

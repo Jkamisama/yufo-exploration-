@@ -1,0 +1,13 @@
+# YUFO Exploration Sim — Python dependencies
+# Tested on Python 3.11, Apple Silicon (M-series).
+# Pin to known-good major versions so future installs stay reproducible.
+
+pygame>=2.6,<3.0
+numpy>=1.26,<3.0
+matplotlib>=3.8,<4.0
+
+# MLX is required only for the V2 transformer scorer (training and inference).
+# It's Apple-Silicon only. On non-Apple machines, comment these two lines out
+# and run with `python main.py --legacy`, which uses the V1 numpy MLP.
+mlx>=0.20; sys_platform == "darwin" and platform_machine == "arm64"
+mlx-metal>=0.20; sys_platform == "darwin" and platform_machine == "arm64"
